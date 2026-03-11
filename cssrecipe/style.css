@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body ::-webkit-scrollbar{
+    display: none;
+}
+
+.container {
+    width: 100%;
+    height: 100%;
+    overflow-x: none;
+    /* display: flex; */
+}
+
+.navcontainer {
+    width: 100%;
+    max-height: 60px;
+    /* background-color: rgb(176, 123, 249); */
+    background-color: #74EBD5;
+    background-image: linear-gradient(90deg, #74EBD5 0%, #9FACE6 100%);
+    /* display: flex; */
+    position: relative;
+}
+
+#navlist {
+    /* margin-left: 10px;
+    margin-right: 10px; */
+    font-size: 2rem;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#heading {
+    color: blue;
+}
+
+a {
+    text-decoration: none;
+}
+
+.contentbox {
+    background-color: aliceblue;
+    width: 60%;
+    margin: auto;
+    /* border: solid 1px black; */
+    display: flex;
+    flex-direction: column;
+    gap: 80px;
+    padding: 2.6rem;
+    box-shadow: 0px 0px 30px black;
+}
+
+#navitems {
+    display: flex;
+    gap: 25px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.rightbox {
+    position: relative;
+    overflow: hidden;
+    transition: all 0.3s linear 0s;
+}
+
+.rightbox img {
+    height: 320px;
+    border-radius: 8%;
+    transition: all 0.5s linear 0s;
+}
+
+.rightbox:hover {
+    transform: scale(1.2);
+    
+}
+
+.rightbox .overlay {
+    position: absolute; 
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(43, 41, 41, 0.601);
+    border-radius: 8%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: all 0.5s linear 0s;
+}
+
+.rightbox:hover .overlay {
+    opacity: 1;
+}
+
+.rightbox .overlay span {
+    color: white;
+    font-size: 1.2rem;
+}
+
+.leftbox {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.leftbox h2 {
+    font-size: 2.5rem;
+}
+
+.leftbox h3 {
+    font-size: 1.9rem;
+}
+
+.ingbox {
+    font-size: 1.3rem;
+}
+
+.process {
+    font-size: 1.1rem;
+}
+
+#footersection {
+    height: 40px;
+    width: 100%;
+    background-color: #74EBD5;
+    background-image: linear-gradient(90deg, #74EBD5 0%, #9FACE6 100%);
+}
+
+#footersection p {
+    font-size: 1.5rem;
+    color: rgb(33, 23, 171);
+    text-align: center;
+}
